@@ -56,10 +56,10 @@ export const workHistory: WorkEntry[] = [
     description:
       'Building cloud-native services for IBM\'s Sovereign Cloud platform in Go and Kubernetes.',
     bullets: [
-      'Develop and maintain cloud-native services for IBM\'s Sovereign Cloud platform, building secure and scalable solutions to support regulated enterprise and government workloads.',
-      'Design and implement backend features using Go and Kubernetes, contributing to microservice architecture, deployment automation, and platform reliability initiatives.',
-      'Collaborate with cross-functional engineering teams to troubleshoot production issues, improve observability, and reduce operational overhead through automation and monitoring enhancements.',
-      'Participate in code reviews, technical design discussions, and agile development processes, delivering high-quality software while ensuring compliance with security and infrastructure standards.',
+      'Restored and stabilized CI/CD and release validation pipelines across multiple Content Cortex release lines (26.0.0, 26.0.1, 26.0.2), resolving 14+ critical BVT and P1 failures and improving release readiness for Essential and Premium offerings.',
+      'Enhanced AI platform test automation by implementing tier-aware MCP validation, API contract testing, and resilience improvements, increasing release confidence and reducing false failures caused by environmental issues.',
+      'Remediated multiple high-severity security vulnerabilities and cryptographic compliance issues, including dependency modernization, secure artifact signing, and FIPS-aligned security upgrades across customer-facing applications.',
+      'Drove adoption of AI-first engineering practices by creating repository-wide AGENTS.md standards and automated review workflows that were adopted across 50+ engineering repositories, improving code quality and development consistency.',
     ],
     logoSrc: '/logos/ibm.jpeg',
     url: 'https://www.ibm.com/products/content-cortex',

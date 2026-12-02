@@ -83,7 +83,7 @@ const TILES: Tile[] = [
   {
     emoji: '📄',
     label: 'Résumé',
-    value: 'August 2026',
+    value: 'December 2026',
     href: '/resume.pdf',
     testId: 'resume',
   },
